@@ -18,3 +18,18 @@ Si estás en un sistema Linux, puedes probar la ISO sin instalar nada:
 ```bash
 qemu-system-x86_64 -enable-kvm -m 2G -cdrom nexos-v1-amd64.iso
 ```
+
+---
+## 
+
+---
+## 🛠️ Solución de Problemas (Troubleshooting)
+
+### "Operating System not found" en VMware o BIOS antigua
+Si encuentras este error, significa que el entorno está configurado en modo **BIOS/Legacy**. 
+
+**La buena noticia**: A partir de la versión **v3.1**, NexOS es una **ISO Híbrida**. Esto significa que:
+- Funciona automáticamente en máquinas configuradas con **BIOS (Legacy)**.
+- Funciona automáticamente en máquinas modernas con **UEFI**.
+
+Si usas una versión anterior a la v3.1, te recomendamos actualizar a la última release o cambiar la configuración de tu VM de BIOS a **UEFI** en las opciones de "VM Settings" -> "Options" -> "Advanced"
