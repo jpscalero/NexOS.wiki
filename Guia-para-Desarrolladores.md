@@ -31,31 +31,6 @@ NexOS/
 │   │       ├── .bashrc                 # Prompt y banner
 │   │       ├── .bash_profile           # Login shell
 │   │       └── .config/               # KDE, Konsole, wallpaper
-│   ```
-NexOS/
-├── build_nexos.sh              # Script maestro de compilación
-├── verify_integrity.sh         # Verificación pre-build (v2.0)
-├── config/
-│   ├── package-lists/
-│   │   ├── desktop.list.chroot     # KDE, xorg, firmware
-│   │   ├── general.list.chroot     # Firefox, Python, ffmpeg
-│   │   ├── server.list.chroot      # Nginx, MariaDB, SSH, UFW
-│   │   └── pentesting.list.chroot  # Nmap, Wireshark, Hydra...
-│   ├── hooks/live/
-│   │   ├── 00-system-branding.chroot   # os-release, motd, hostname
-│   │   ├── 01-metasploit.chroot        # Instalación Metasploit
-│   │   ├── 02-user-setup.chroot        # Usuario nexos, sudo, grupos
-│   │   ├── 03-service-config.chroot    # SSH banner, servicios, UFW
-│   │   ├── 04-kde-custom.chroot        # SDDM tema, wallpaper, KDE
-│   │   └── 99-cleanup.chroot           # Limpieza de caché y locales
-│   ├── includes.chroot/
-│   │   ├── etc/hostname
-│   │   ├── etc/hosts
-│   │   ├── etc/ssh/nexos-banner        # Banner legal SSH
-│   │   └── etc/skel/                   # Perfil de usuario
-│   │       ├── .bashrc                 # Prompt y banner
-│   │       ├── .bash_profile           # Login shell
-│   │       └── .config/               # KDE, Konsole, wallpaper
 │   └── includes.binary/
 │       └── boot/grub/
 │           ├── grub.cfg                # Menú de arranque
